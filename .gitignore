@@ -1,0 +1,56 @@
+# Claude Code / AI assistant files
+.claude/
+CLAUDE.md
+claude.json
+.claude.json
+
+# Build artifacts
+build/
+tmp/
+sstate-cache/
+cache/
+downloads/
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
+*.log.*
+log/
+
+# Test outputs
+test-results/
+test-reports/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.env
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# BitBake specific
+bitbake-cookerdaemon.log
+pseudodone
